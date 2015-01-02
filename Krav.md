@@ -44,3 +44,4 @@ Säkerhet
 * S2. Webbtjänst.
 * S3. Ingen admin eller gruppalternativ i fas 1
 * S4. I den mån adnin behövs har alla åtkomst till det i fas 1
+* S5. Tre-schema arkitektur, med parsing schema för båda applikationerna som samma access-schema.
