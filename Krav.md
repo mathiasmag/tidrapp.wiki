@@ -24,3 +24,23 @@ Tidrapportering
 * T4. Mer tid än definierad max per dag eller totalt för konsulten kan inte registreras.
 * T5. Tid kan inte registreras mot stängda rapporter.
 * T6. Data kan sparas som draft och sen skickas när konsulten anser rapporten vara komplett.
+* T7. Vid komplett rapport skapas månadsrapport i Google Drive och email skickas till Rebecca.
+
+Webapplikation
+* W1. Byggd i APEX och 100% baserad på webbtjänster.
+* W2. Tillåter registrering av enligt krav för tidrapportering.
+* W3. Byggd med responsive design som hanterar iphone, iPad, och desktop storlek på skärm.
+* W4. Fokus på enkelhet för tidrapportering. Minimera antal sidladdningar och steg för redovisning av tid.
+
+IOS-applikation
+* I1. Byggd med Swift och med autolayout för att hantera både iPhone och iPad.
+* I2. Hanterar alla krav under Tidrapportering.
+* I3. 100% baserad på webbtjänster
+* I4. Fokuserad på enkelhet för tidrapportering
+* I5. Inloggning skall kommas ihåg
+
+Säkerhet
+* S1. Låg nivå, men egen säkerhet behövs så att både IOS och Webb kan logga på med samma mekanism.
+* S2. Webbtjänst.
+* S3. Ingen admin eller gruppalternativ i fas 1
+* S4. I den mån adnin behövs har alla åtkomst till det i fas 1
