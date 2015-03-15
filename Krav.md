@@ -9,6 +9,15 @@ Här är listan på krav för lösningen.
 * Ö6. Lösningen skall vara minsta möjliga för att få tidredovisning till Lotte.
 * Ö7. Data skapas bara, ingen uppdatering. Förändring via ny post.
 
+Datamodell
+* D1 Alla tabeller måste ha ett namn bestående av minste två ord separerade med _.
+* D2 Alla kolumner har en domän angiven som sista nod (efter sista _).
+* D3 Ingen kolumn får ha en domän som inte är definierad i datadomän.txt
+* D4 Alla kolumners definition skall följa domänens spec.
+* D5 Reglerna för datamodellen skall valideras automatiskt då tabeller skapas. Det görs via en databastrigger.
+* D6 Kvalitetskontrollen definieras i ett separat schema så rätt att ändra den inte ges till den som får ändra
+     systemets objekt.
+
 Konsulter
 * K1. Det skall gå att registrera nya konsulter.
 * K2. Det skall gå att inaktivera konsulter.
